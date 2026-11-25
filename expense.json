@@ -1,0 +1,12 @@
+[
+    {"date": "2026-11-01", "category": "Food", "amount": 250.0, "note": "Lunch at college canteen"},
+    {"date": "2026-11-03", "category": "Travel", "amount": 120.0, "note": "Auto to Kothrud depot"},
+    {"date": "2026-11-05", "category": "Utilities", "amount": 499.0, "note": "Mobile recharge"},
+    {"date": "2026-11-08", "category": "Food", "amount": 320.0, "note": "Dinner with friends"},
+    {"date": "2026-11-10", "category": "Shopping", "amount": 650.0, "note": "Workshop stationery & lab manual"},
+    {"date": "2026-11-12", "category": "Travel", "amount": 150.0, "note": "Metro & bus pass"},
+    {"date": "2026-11-14", "category": "Food", "amount": 280.0, "note": "Snacks and coffee"},
+    {"date": "2026-11-16", "category": "Entertainment", "amount": 450.0, "note": "Weekend movie ticket"},
+    {"date": "2026-11-18", "category": "Shopping", "amount": 3800.0, "note": "New running shoes"},
+    {"date": "2026-11-20", "category": "Food", "amount": 210.0, "note": "Breakfast and juice"}
+]

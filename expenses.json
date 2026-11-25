@@ -1,0 +1,38 @@
+[
+    {
+        "date": "2026-11-22",
+        "category": "Food",
+        "amount": 100.0,
+        "note": "General"
+    },
+    {
+        "date": "2026-11-22",
+        "category": "Entertainment",
+        "amount": 200.0,
+        "note": "movi eicket"
+    },
+    {
+        "date": "2026-11-22",
+        "category": "Other",
+        "amount": 1000.0,
+        "note": "party"
+    },
+    {
+        "date": "2026-11-22",
+        "category": "Utilities",
+        "amount": 2000.0,
+        "note": "grocery"
+    },
+    {
+        "date": "2026-11-22",
+        "category": "Travel",
+        "amount": 500.0,
+        "note": "metro pass"
+    },
+    {
+        "date": "2026-11-22",
+        "category": "Food",
+        "amount": 3500.0,
+        "note": "mess"
+    }
+]
